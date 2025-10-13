@@ -18,7 +18,6 @@ function AnimeListPage() {
     })
 
     async function fetchAnimeWithFilters(filters = {}, page = 1) {
-        console.log(page);
         const defaultParams = {
             page: page,
             limit: 20,

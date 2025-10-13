@@ -1,0 +1,245 @@
+.animeDetail {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.animeHeader {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    align-items: flex-start;
+}
+
+.animePoster {
+    flex-shrink: 0;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.animePoster img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.animePoster:hover img {
+    transform: scale(1.05);
+}
+
+.animeInfo {
+    flex: 1;
+}
+
+.animeTitle {
+    font-size: 2.5rem;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.animeSynopsis {
+    color: #4a5568;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.animeDetails {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.detailCard {
+    background: #f7fafc;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+}
+
+.detailLabel {
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detailValue {
+    color: #2d3748;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.animeScore {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, #ffd700 0%, #ff6b6b 100%);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.animeGenres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.genreTag {
+    background: #667eea;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.genreTag:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+.animeTrailer {
+    margin-top: 3rem;
+}
+
+.trailerContainer {
+    position: relative;
+    padding-bottom: 56.25%;
+    /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-top: 1rem;
+}
+
+.trailerContainer iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.backButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.backButton:hover {
+    background: #5a67d8;
+    transform: translateX(-5px);
+}
+
+.loadingState {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-size: 1.2rem;
+    color: #718096;
+}
+
+.errorState {
+    text-align: center;
+    padding: 3rem;
+    color: #e53e3e;
+}
+
+/* Адаптивность */
+@media (max-width: 968px) {
+    .animeHeader {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .animePoster {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .animeTitle {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .animeDetail {
+        padding: 1rem;
+        margin: 1rem;
+    }
+
+    .animeDetails {
+        grid-template-columns: 1fr;
+    }
+
+    .animeTitle {
+        font-size: 1.8rem;
+    }
+
+    .animeSynopsis {
+        font-size: 1rem;
+    }
+}
+
+/* Дополнительные стили для статусов */
+.statusAiring {
+    color: #38a169;
+    font-weight: 600;
+}
+
+.statusComplete {
+    color: #3182ce;
+    font-weight: 600;
+}
+
+.statusUpcoming {
+    color: #d69e2e;
+    font-weight: 600;
+}
+
+/* Стили для типа аниме */
+.typeBadge {
+    display: inline-block;
+    background: #edf2f7;
+    color: #4a5568;
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
